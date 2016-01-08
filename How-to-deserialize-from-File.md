@@ -19,7 +19,7 @@ if (!objJSON["is_human"].ValueOf()){
     Console.WriteLine(objJSON["name"].ValueOf() + " is " + objJSON["age"].ValueOf()+" years old");
 }
 ```
-Get more at [https://github.com/YangFan789/FadeJson/wiki/How-to-deserialize-from-String](How to deserialize from String).
+Get more at [How to deserialize from String](https://github.com/YangFan789/FadeJson/wiki/How-to-deserialize-from-String).
 
 But FadeJson has can deserialize from file:
 ```
