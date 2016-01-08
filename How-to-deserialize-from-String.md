@@ -15,3 +15,6 @@ or
 ```
 jsonObject[_key].ValueOf();//recommend
 ```
+At .Net 3.5,"ValueOf()" will return an object,you should force convert to the value's real type.
+
+And at .Net 4.0+,"ValueOf()" will return the value's real type straightly.
