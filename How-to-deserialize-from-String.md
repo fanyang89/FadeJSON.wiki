@@ -9,7 +9,7 @@ if (!objJSON["is_human"].ValueOf()){
 want get the key-value's value?
 you can use
 ```
-jsonObject[_key].Value;//This may not work well for Int
+jsonObject[_key].Value;
 ```
 or
 ```
